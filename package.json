@@ -1,0 +1,14 @@
+{
+  "name": "demomed-assessment",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Compute and submit patient alerts for the simulated DemoMed assessment.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  }
+}
